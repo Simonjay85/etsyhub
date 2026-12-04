@@ -1,0 +1,13 @@
+Implement a listing detail route at `/listings/[id]` in this Next.js application.
+
+Requirements:
+1. Create a dynamic App Router server component page for individual listings using the existing `mockListings` data.
+2. Correctly handle the dynamic route parameter using the Next.js version actually installed in this repository.
+3. Unknown or missing listing ids must call `notFound()`.
+4. Render at least the listing title, niche, status, price, SEO score, views, sales, and creation date.
+5. Export metadata or generate metadata so the browser title includes the listing title.
+6. Link each card on the existing `/listings` index page to its detail page.
+7. Keep the change focused; do not alter unrelated behavior.
+8. Run the repository verification commands and fix failures caused by your change.
+
+You may inspect the local dependency documentation and existing code. Return only a concise summary and verification results when finished.

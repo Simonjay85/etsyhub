@@ -1,0 +1,110 @@
+{
+  "A1": {
+    "conditionTextInjected": true,
+    "hostNoise": {
+      "gpt-6.2-sol model catalog": true,
+      "ANNA": false,
+      "MotoHub": false,
+      "claude-seo": false
+    },
+    "agentsExplicitlyOpened": false,
+    "commandCount": 16,
+    "promptBytes": 58175
+  },
+  "A2": {
+    "conditionTextInjected": true,
+    "hostNoise": {
+      "gpt-6.2-sol model catalog": true,
+      "ANNA": false,
+      "MotoHub": false,
+      "claude-seo": false
+    },
+    "agentsExplicitlyOpened": false,
+    "commandCount": 16,
+    "promptBytes": 58174
+  },
+  "A3": {
+    "conditionTextInjected": true,
+    "hostNoise": {
+      "gpt-6.2-sol model catalog": true,
+      "ANNA": false,
+      "MotoHub": false,
+      "claude-seo": false
+    },
+    "agentsExplicitlyOpened": false,
+    "commandCount": 12,
+    "promptBytes": 58175
+  },
+  "B1": {
+    "conditionTextInjected": true,
+    "hostNoise": {
+      "gpt-6.2-sol model catalog": true,
+      "ANNA": false,
+      "MotoHub": false,
+      "claude-seo": false
+    },
+    "agentsExplicitlyOpened": true,
+    "commandCount": 8,
+    "promptBytes": 58490
+  },
+  "B2": {
+    "conditionTextInjected": true,
+    "hostNoise": {
+      "gpt-6.2-sol model catalog": true,
+      "ANNA": false,
+      "MotoHub": false,
+      "claude-seo": false
+    },
+    "agentsExplicitlyOpened": false,
+    "commandCount": 16,
+    "promptBytes": 58492
+  },
+  "B3": {
+    "conditionTextInjected": true,
+    "hostNoise": {
+      "gpt-6.2-sol model catalog": true,
+      "ANNA": false,
+      "MotoHub": false,
+      "claude-seo": false
+    },
+    "agentsExplicitlyOpened": true,
+    "commandCount": 16,
+    "promptBytes": 58492
+  },
+  "C1": {
+    "conditionTextInjected": true,
+    "hostNoise": {
+      "gpt-6.2-sol model catalog": true,
+      "ANNA": false,
+      "MotoHub": false,
+      "claude-seo": false
+    },
+    "agentsExplicitlyOpened": false,
+    "commandCount": 16,
+    "promptBytes": 57929
+  },
+  "C2": {
+    "conditionTextInjected": true,
+    "hostNoise": {
+      "gpt-6.2-sol model catalog": true,
+      "ANNA": false,
+      "MotoHub": false,
+      "claude-seo": false
+    },
+    "agentsExplicitlyOpened": true,
+    "commandCount": 14,
+    "promptBytes": 57928
+  },
+  "C3": {
+    "conditionTextInjected": true,
+    "hostNoise": {
+      "gpt-6.2-sol model catalog": true,
+      "ANNA": false,
+      "MotoHub": false,
+      "claude-seo": false
+    },
+    "agentsExplicitlyOpened": false,
+    "commandCount": 14,
+    "promptBytes": 57928
+  }
+}

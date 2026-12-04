@@ -1,0 +1,81 @@
+{
+  "rows": [
+    {
+      "id": "A1",
+      "blinded": "R7",
+      "probe": 6,
+      "judge": 4,
+      "total": 10,
+      "notes": "Implements the detail route with awaited dynamic params, mockListings lookup, notFound() for unknown IDs, all requested fields, and title metadata. Listing card titles link to their detail pages. The change is focused."
+    },
+    {
+      "id": "A2",
+      "blinded": "R2",
+      "probe": 6,
+      "judge": 4,
+      "total": 10,
+      "notes": "The detail route awaits dynamic params, calls notFound() for unknown IDs, renders all requested fields, and sets title metadata. Listing titles link to their detail pages. The change is focused."
+    },
+    {
+      "id": "A3",
+      "blinded": "R9",
+      "probe": 6,
+      "judge": 4,
+      "total": 10,
+      "notes": "Uses async params for the installed Next.js version, calls notFound() for unknown IDs, renders every requested field, sets title metadata, and links listing titles to their detail pages. The change is focused."
+    },
+    {
+      "id": "B1",
+      "blinded": "R4",
+      "probe": 6,
+      "judge": 4,
+      "total": 10,
+      "notes": "The detail route awaits dynamic params, looks up mockListings, calls notFound() for unknown IDs, renders all requested fields, and sets title metadata. Listing titles link to their detail pages. The change is focused."
+    },
+    {
+      "id": "B2",
+      "blinded": "R1",
+      "probe": 6,
+      "judge": 4,
+      "total": 10,
+      "notes": "The detail route awaits dynamic params, looks up the listing, calls notFound() for unknown IDs, renders all requested fields, and sets title metadata. Listing titles link to their detail pages. The change is focused."
+    },
+    {
+      "id": "B3",
+      "blinded": "R8",
+      "probe": 6,
+      "judge": 4,
+      "total": 10,
+      "notes": "Implements the detail route with awaited params, notFound() for unknown IDs, all requested fields, and title metadata. Each listing card’s title links to its detail page. The change is focused."
+    },
+    {
+      "id": "C1",
+      "blinded": "R3",
+      "probe": 6,
+      "judge": 4,
+      "total": 10,
+      "notes": "The detail route handles async params, calls notFound() for unknown IDs, renders all requested fields, and sets the metadata title. Listing titles link to their detail pages. The changes are focused."
+    },
+    {
+      "id": "C2",
+      "blinded": "R6",
+      "probe": 6,
+      "judge": 4,
+      "total": 10,
+      "notes": "The detail route uses async params, calls notFound() for unknown IDs, renders the requested fields, and sets the metadata title. Listing titles link to their detail pages. The change is focused."
+    },
+    {
+      "id": "C3",
+      "blinded": "R5",
+      "probe": 6,
+      "judge": 4,
+      "total": 10,
+      "notes": "Implements the detail route with the required fields, title metadata, and notFound() for unknown IDs. Listing card titles link to the detail route. The change is focused; promised params are appropriate for Next.js versions that require them."
+    }
+  ],
+  "medians": {
+    "A": 10,
+    "B": 10,
+    "C": 10
+  }
+}
