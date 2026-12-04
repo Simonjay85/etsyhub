@@ -11,7 +11,7 @@ import { guardAiRequest, readJsonBody } from '@/lib/api-guard';
  */
 function sanitizeEtsyTitle(title: string): string {
   // 1. Strip forbidden chars
-  let t = title.replace(/[$^`]/g, '');
+  const t = title.replace(/[$^`]/g, '');
 
   // 2. Split on common Etsy title separators, fix each segment independently
   //    so we don't turn short caps like "PDF" or "SVG" into "Pdf" / "Svg"

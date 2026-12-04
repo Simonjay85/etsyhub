@@ -16,7 +16,7 @@ export function BackgroundControls() {
           <Label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Mode</Label>
           <Select 
             value={settings.background.mode} 
-            onValueChange={(v) => updateBackgroundSettings({ mode: v as any })}
+            onValueChange={(v) => updateBackgroundSettings({ mode: v as typeof settings.background.mode })}
           >
             <SelectTrigger className="w-full text-sm font-medium h-9">
               <SelectValue placeholder="Mode" />

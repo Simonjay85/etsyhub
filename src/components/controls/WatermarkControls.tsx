@@ -7,7 +7,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 export function WatermarkControls() {
   const { settings, updateWatermarkSettings } = useEditorStore()
   
-  const h = (k: keyof typeof settings.watermark, v: any) => {
+  const h = <K extends keyof typeof settings.watermark>(k: K, v: (typeof settings.watermark)[K]) => {
     updateWatermarkSettings({ [k]: v })
   }
 
@@ -27,7 +27,7 @@ export function WatermarkControls() {
             <Label className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Position</Label>
             <Select 
               value={settings.watermark.position} 
-              onValueChange={(v) => h('position', v)}
+              onValueChange={(v) => { if (v) h('position', v as typeof settings.watermark.position) }}
             >
               <SelectTrigger className="w-full text-sm font-medium h-9">
                 <SelectValue placeholder="Position" />
@@ -47,7 +47,7 @@ export function WatermarkControls() {
             </div>
             <Slider 
               value={[settings.watermark.size]} 
-              onValueChange={(val: any) => h('size', Array.isArray(val) ? val[0] : val)} 
+              onValueChange={(val: number[]) => h('size', Array.isArray(val) ? val[0] : val)} 
               max={100} min={10} step={1} 
             />
           </div>
@@ -59,7 +59,7 @@ export function WatermarkControls() {
             </div>
             <Slider 
               value={[settings.watermark.opacity]} 
-              onValueChange={(val: any) => h('opacity', Array.isArray(val) ? val[0] : val)} 
+              onValueChange={(val: number[]) => h('opacity', Array.isArray(val) ? val[0] : val)} 
               max={100} min={0} step={1} 
             />
           </div>

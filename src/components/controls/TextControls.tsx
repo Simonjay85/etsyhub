@@ -13,7 +13,7 @@ export function TextControls() {
     sourceImage 
   } = useEditorStore()
   
-  const h = (k: keyof typeof settings.text, v: any) => {
+  const h = <K extends keyof typeof settings.text>(k: K, v: (typeof settings.text)[K]) => {
     updateTextSettings({ [k]: v })
   }
 
@@ -35,7 +35,7 @@ export function TextControls() {
             <div className="space-y-1">
               <Label htmlFor="removeTemply" className="text-sm font-semibold tracking-tight cursor-pointer">Rebrand Main Title</Label>
               <p className="text-xs text-muted-foreground max-w-[200px] leading-relaxed">
-                Remove "PLR RESELL" and standardize the title to "DIGITAL PLANNER".
+                Remove &quot;PLR RESELL&quot; and standardize the title to &quot;DIGITAL PLANNER&quot;.
               </p>
             </div>
             <Switch 
@@ -52,7 +52,7 @@ export function TextControls() {
               <div className="space-y-1">
                 <Label htmlFor="replacePlr" className="text-sm font-semibold tracking-tight cursor-pointer">Clean Promotional Badges</Label>
                 <p className="text-xs text-muted-foreground max-w-[200px] leading-relaxed">
-                  Inpaint AI over the "PLR RESELL / Canva Pro" sticker.
+                  Inpaint AI over the &quot;PLR RESELL / Canva Pro&quot; sticker.
                 </p>
               </div>
               <Switch 
@@ -87,7 +87,7 @@ export function TextControls() {
           <div className="space-y-1">
             <Label htmlFor="removeUnwanted" className="text-sm font-semibold tracking-tight cursor-pointer">Remove Subtitle Banner</Label>
             <p className="text-xs text-muted-foreground max-w-[200px] leading-relaxed">
-              Delete the "READY TO EDIT, REBRAND & RESELL..." banner.
+              Delete the &quot;READY TO EDIT, REBRAND & RESELL...&quot; banner.
             </p>
           </div>
           <Switch 
@@ -112,9 +112,9 @@ export function TextControls() {
                 const { processImageWithNanoBanana } = await import('@/lib/actions/editImageWithAI')
                 const res = await processImageWithNanoBanana('', [], 'inpaint')
                 setAiImageUrl(res.resultImageUrl)
-              } catch (err: any) {
+              } catch (err) {
                 // Alert the user that the API key is missing or failed
-                alert(err.message)
+                alert(err instanceof Error ? err.message : String(err))
               } finally {
                 setAiProcessing(false)
               }

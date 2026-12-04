@@ -193,8 +193,8 @@ export default function SpreadsheetImporter({ onImportDone }: Props) {
             className="flex flex-col gap-4 p-4 border border-white/5 bg-slate-900/30 rounded-2xl"
           >
             <div className="text-xs text-blue-200/70 bg-blue-500/10 border border-blue-500/20 rounded-xl p-3 leading-relaxed">
-              📋 Sheet must be shared as <strong className="text-blue-400">"Anyone with the link can view"</strong><br />
-              <span className="text-[10px] opacity-70">File → Share → Change to "Anyone with the link"</span>
+              📋 Sheet must be shared as <strong className="text-blue-400">&quot;Anyone with the link can view&quot;</strong><br />
+              <span className="text-[10px] opacity-70">File → Share → Change to &quot;Anyone with the link&quot;</span>
             </div>
             
             <div className="relative">

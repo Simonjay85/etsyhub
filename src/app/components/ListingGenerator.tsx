@@ -70,7 +70,7 @@ export default function ListingGenerator() {
             AI SEO Generator
           </h2>
           <p className="text-slate-400 max-w-lg mx-auto">
-            Input a keyword or seed phrase, and we'll engineer a high-converting Title, Description, and Tag set optimized for the Etsy algorithm.
+            Input a keyword or seed phrase, and we&apos;ll engineer a high-converting Title, Description, and Tag set optimized for the Etsy algorithm.
           </p>
         </div>
 

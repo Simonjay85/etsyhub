@@ -1,4 +1,4 @@
-import { MOCKUP_TEMPLATES, MockupTemplate } from './templates';
+import { MOCKUP_TEMPLATES, MockupTemplate, TextLayer } from './templates';
 
 async function loadImage(src: string): Promise<HTMLImageElement> {
   return new Promise((resolve, reject) => {
@@ -20,7 +20,7 @@ function drawRoundedRect(ctx: CanvasRenderingContext2D, x: number, y: number, w:
   ctx.closePath();
 }
 
-function drawText(ctx: CanvasRenderingContext2D, text: any) {
+function drawText(ctx: CanvasRenderingContext2D, text: TextLayer) {
   ctx.font = `${text.fontWeight} ${text.fontSize}px ${text.fontFamily}`;
   ctx.textAlign = text.align;
   ctx.textBaseline = 'middle';
@@ -656,7 +656,7 @@ async function renderCollectionFan(
   const parts = subtitle ? subtitle.split('|') : ['EASY SETUP', 'BEGINNER FRIENDLY', 'FULLHOUSE LIST'];
   ctx.font = '700 36px system-ui, sans-serif';
   ctx.fillStyle = '#555';
-  let badgeX = 1000 - (parts.length - 1) * 220 / 2;
+  const badgeX = 1000 - (parts.length - 1) * 220 / 2;
   parts.forEach((part, i) => {
     const label = part.trim();
     const first = label.split(' ')[0];

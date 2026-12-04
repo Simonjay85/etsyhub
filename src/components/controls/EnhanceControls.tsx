@@ -60,7 +60,7 @@ export function EnhanceControls() {
           </div>
           <Slider 
             value={[settings.enhancement.intensity]} 
-            onValueChange={(val: any) => h('intensity', Array.isArray(val) ? val[0] : val)} 
+            onValueChange={(val: number[]) => h('intensity', Array.isArray(val) ? val[0] : val)} 
             max={100} 
             step={1} 
           />

@@ -122,7 +122,7 @@ export async function generatePreview(state: EditorState): Promise<string> {
     ctx.font = `bold ${fontSize}px sans-serif`
     
     let x = width / 2
-    let y = height - 20
+    const y = height - 20
     if (state.settings.watermark.position === 'bottom-left') {
       ctx.textAlign = 'left'
       x = 20

@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { LayoutDashboard, Palette, Store, Settings, BarChart2, Menu, X } from 'lucide-react';
@@ -11,15 +11,12 @@ const NAV = [
   { href: '/studio', label: 'Design Studio', icon: Palette },
   { href: '/research', label: 'Keyword Research', icon: BarChart2 },
   { href: '/listings', label: 'Listings', icon: Store },
-];
+] as const;
 
 export default function Sidebar() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
 
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
 
   return (
     <>
@@ -43,7 +40,7 @@ export default function Sidebar() {
 
         <nav className={styles.nav}>
           {NAV.map(({ href, label, icon: Icon }) => (
-            <Link key={href} href={href} className={styles.navLink} aria-current={pathname === href ? 'page' : undefined}>
+            <Link key={href} href={href} className={styles.navLink} aria-current={pathname === href ? 'page' : undefined} onClick={() => setOpen(false)}>
               <Icon size={20} />
               <span>{label}</span>
             </Link>
@@ -52,7 +49,7 @@ export default function Sidebar() {
 
         <div className={styles.footer}>
           <p className={styles.userEmail}>Demo mode · no account required</p>
-          <Link href="/settings" className={styles.navLink} aria-current={pathname === '/settings' ? 'page' : undefined}>
+          <Link href="/settings" className={styles.navLink} aria-current={pathname === '/settings' ? 'page' : undefined} onClick={() => setOpen(false)}>
             <Settings size={20} />
             <span>Settings</span>
           </Link>

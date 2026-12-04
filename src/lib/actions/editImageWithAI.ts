@@ -62,8 +62,8 @@ export async function processImageWithNanoBanana(
       resultImageUrl: data.output_url || data.result // Based on their schema
     }
 
-  } catch (error: any) {
-    console.error("Nano Banana API Error:", error.message)
-    throw new Error(error.message || "AI inpaint failed. Please try again later.")
+  } catch (error) {
+    console.error("Nano Banana API Error:", error instanceof Error ? error.message : error)
+    throw new Error(error instanceof Error ? error.message : "AI inpaint failed. Please try again later.")
   }
 }

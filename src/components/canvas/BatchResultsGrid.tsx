@@ -88,7 +88,7 @@ export function BatchResultsGrid() {
         <div className="mt-8 bg-violet-600/10 border border-violet-500/20 rounded-xl p-6 text-center shadow-lg">
           <h3 className="text-violet-400 font-semibold mb-2">Want to change the texts?</h3>
           <p className="text-sm text-slate-300 mb-4 max-w-lg mx-auto">
-            Close this review window to edit the "Features" and "What You Will Get" texts in the left sidebar, then click Generate again!
+            Close this review window to edit the &quot;Features&quot; and &quot;What You Will Get&quot; texts in the left sidebar, then click Generate again!
           </p>
           <button 
             onClick={() => setBatchMockups([])}

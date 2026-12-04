@@ -1,8 +1,10 @@
+import path from "node:path";
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  experimental: {
-    optimizePackageImports: ['lucide-react'],
+  typedRoutes: true,
+  turbopack: {
+    root: path.resolve(process.cwd()),
   },
 };
 
